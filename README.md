@@ -6,7 +6,7 @@ A defensive network auditing tool written in Python that scans TCP ports **only 
 
 Built for the CodeNova Internship Program (Batch 02), Cybersecurity Domain, Task 2.
 
-**Author:** Oseni Olayemi Solomon, Department of Cybersecurity, School of Computing, FUTA
+**Author:** Oseni Olayemi Solomon, Department of Cybersecurity, School of Computing, FUTA 
 
 ---
 
